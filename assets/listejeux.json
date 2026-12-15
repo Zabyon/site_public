@@ -1,0 +1,962 @@
+const jeux = [
+  {
+    titre: "Cherche et trouve - Les Lettres",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 1,
+    joueursMax: 4,
+    duree: "20 min",
+    age: "6+",
+    description: "Jeu éducatif d'observation et de rapidité pour retrouver des lettres."
+  },
+  {
+    titre: "Carcassonne - BigBox",
+    categorie: "strategie",
+    categorieLabel: "Stratégie",
+    joueursMin: 2,
+    joueursMax: 6,
+    duree: "35 min",
+    age: "7+",
+    description: "Placement de tuiles tactique pour bâtir des cités médiévales, routes et abbayes."
+  },
+  {
+    titre: "Little Action",
+    categorie: "ambiance",
+    categorieLabel: "Ambiance",
+    joueursMin: 2,
+    joueursMax: 4,
+    duree: "10 min",
+    age: "2+",
+    description: "Premiers défis d'adresse et de dextérité avec des animaux pour les tout-petits."
+  },
+  {
+    titre: "Cluedo Junior",
+    categorie: "cooperatif",
+    categorieLabel: "Coopératif",
+    joueursMin: 2,
+    joueursMax: 6,
+    duree: "20 min",
+    age: "4+",
+    description: "Jeu d'enquête et de déduction accessible aux plus jeunes pour résoudre un mystère."
+  },
+  {
+    titre: "Escargots Go !",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 2,
+    joueursMax: 3,
+    duree: "10 min",
+    age: "4+",
+    description: "Course d'escargots colorée mêlant lancers de dés et premiers choix tactiques."
+  },
+  {
+    titre: "Labyrinth Junior",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 2,
+    joueursMax: 4,
+    duree: "15-20 min",
+    age: "4+",
+    description: "Faites coulisser les couloirs du labyrinthe pour retrouver les trésors cachés."
+  },
+  {
+    titre: "Les contraires",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 1,
+    joueursMax: 4,
+    duree: "10 min",
+    age: "2+",
+    description: "Jeu d'association de cartes pour apprendre à reconnaître les contraires en s'amusant."
+  },
+  {
+    titre: "Les Incollables - Petit Bac",
+    categorie: "ambiance",
+    categorieLabel: "Ambiance",
+    joueursMin: 2,
+    joueursMax: 6,
+    duree: "20 min",
+    age: "6+",
+    description: "Jeu de lettres et de rapidité autour de thèmes de culture générale."
+  },
+  {
+    titre: "Little Coopération",
+    categorie: "cooperatif",
+    categorieLabel: "Coopératif",
+    joueursMin: 2,
+    joueursMax: 4,
+    duree: "5 min",
+    age: "2+",
+    description: "Aidez ensemble les petits animaux de la banquise à rejoindre leur igloo avant que le pont ne s'effondre."
+  },
+  {
+    titre: "Mes Premiers Jeux - Ma première pêche",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 1,
+    joueursMax: 4,
+    duree: "10 min",
+    age: "2+",
+    description: "Jeu d'adresse magnétique pour pêcher des poissons colorés et reconnaitre les formes."
+  },
+  {
+    titre: "Mes Premiers Jeux - Premier Verger",
+    categorie: "cooperatif",
+    categorieLabel: "Coopératif",
+    joueursMin: 1,
+    joueursMax: 4,
+    duree: "5 min",
+    age: "2+",
+    description: "Cueillez tous les fruits du verger en équipe avant que le corbeau n'arrive au bout du chemin."
+  },
+  {
+    titre: "Qui mange quoi ?",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 1,
+    joueursMax: 4,
+    duree: "15 min",
+    age: "3+",
+    description: "Jeu de découverte sur l'alimentation des animaux pour les jeunes enfants."
+  },
+  {
+    titre: "Trésors à la Dérive",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 2,
+    joueursMax: 5,
+    duree: "30 min",
+    age: "6+",
+    description: "Jeu de tuiles et d'adresse dans l'univers des pirates à la recherche de trésors."
+  },
+  {
+    titre: "Une patate à vélo",
+    categorie: "ambiance",
+    categorieLabel: "Ambiance",
+    joueursMin: 2,
+    joueursMax: 4,
+    duree: "20 min",
+    age: "3+",
+    description: "Jeu de cartes plein d'humour où l'on vote pour les situations les plus farfelues."
+  },
+  {
+    titre: "Vocabulon des petits",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 1,
+    joueursMax: 6,
+    duree: "20 min",
+    age: "3+",
+    description: "Jeu d'éveil et d'observation pour enrichir son vocabulaire à travers des scènes du quotidien."
+  },
+  {
+    titre: "2 Pommes 3 Pains",
+    categorie: "ambiance",
+    categorieLabel: "Ambiance",
+    joueursMin: 2,
+    joueursMax: 6,
+    duree: "15-30 min",
+    age: "8+",
+    description: "Jeu de cartes et de rapidité où il faut compter sans se tromper malgré les pièges."
+  },
+  {
+    titre: "6 qui Surprend !",
+    categorie: "ambiance",
+    categorieLabel: "Ambiance",
+    joueursMin: 2,
+    joueursMax: 10,
+    duree: "45 min",
+    age: "10+",
+    description: "Variante pleine de rebondissements du célèbre jeu de cartes où l'on évite de ramasser les têtes de bœufs."
+  },
+  {
+    titre: "7 Wonders Duel",
+    categorie: "strategie",
+    categorieLabel: "Stratégie",
+    joueursMin: 2,
+    joueursMax: 2,
+    duree: "30 min",
+    age: "10+",
+    description: "Affrontement stratégique pour deux joueurs visant à développer sa civilisation sur trois âges."
+  },
+  {
+    titre: "99 games",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 2,
+    joueursMax: 6,
+    duree: "15-30 min",
+    age: "3+",
+    description: "Coffret multi-jeux familial réunissant des classiques de dés, de pions et de parcours."
+  },
+  {
+    titre: "Au Loup !",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 1,
+    joueursMax: 4,
+    duree: "15 min",
+    age: "4+",
+    description: "Jeu de mémoire et de prise de risque pour cueillir des fleurs dans la forêt sans tomber sur le loup."
+  },
+  {
+    titre: "Azul",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 2,
+    joueursMax: 4,
+    duree: "30-45 min",
+    age: "8+",
+    description: "Placement de tuiles tactique pour décorer les murs du palais royal d'Evora."
+  },
+  {
+    titre: "Bazar Bizarre Junior",
+    categorie: "ambiance",
+    categorieLabel: "Ambiance",
+    joueursMin: 2,
+    joueursMax: 8,
+    duree: "20-30 min",
+    age: "3+",
+    description: "Jeu d'observation et de rapidité où il faut attraper les bons objets selon les couleurs de la carte."
+  },
+  {
+    titre: "Blackwood",
+    categorie: "strategie",
+    categorieLabel: "Stratégie",
+    joueursMin: 2,
+    joueursMax: 4,
+    duree: "45-60 min",
+    age: "10+",
+    description: "Jeu de plateau fantastique combinant draft et gestion de main dans un univers médiéval."
+  },
+  {
+    titre: "Cache Ton Cash",
+    categorie: "ambiance",
+    categorieLabel: "Ambiance",
+    joueursMin: 2,
+    joueursMax: 6,
+    duree: "30 min",
+    age: "7+",
+    description: "Jeu de cartes malin mêlant bluff et enchères pour amasser le plus gros butin."
+  },
+  {
+    titre: "Cadomino",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 2,
+    joueursMax: 6,
+    duree: "15 min",
+    age: "5+",
+    description: "Jeu d'observation et de rapidité autour de dominos illustrés d'animaux."
+  },
+  {
+    titre: "Casino pirate",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 3,
+    joueursMax: 5,
+    duree: "30 min",
+    age: "6+",
+    description: "Jeu de cartes et d'enchères dans l'univers des pirates à la conquête de pierres précieuses."
+  },
+  {
+    titre: "Catapult'eau!",
+    categorie: "ambiance",
+    categorieLabel: "Ambiance",
+    joueursMin: 2,
+    joueursMax: 5,
+    duree: "10 min",
+    age: "5+",
+    description: "Jeu d'adresse et de dextérité plein d'action mettant en scène des lapins."
+  },
+  {
+    titre: "Caverna",
+    categorie: "strategie",
+    categorieLabel: "Stratégie",
+    joueursMin: 1,
+    joueursMax: 7,
+    duree: "120 min",
+    age: "12+",
+    description: "Grand jeu de gestion et de placement d'ouvriers où l'on développe une famille de nains."
+  },
+  {
+    titre: "Celestia",
+    categorie: "ambiance",
+    categorieLabel: "Ambiance",
+    joueursMin: 2,
+    joueursMax: 6,
+    duree: "30 min",
+    age: "8+",
+    description: "Jeu de bluff et de stop ou encore à bord d'un aéronef explorant des cités célestes."
+  },
+  {
+    titre: "Codenames",
+    categorie: "ambiance",
+    categorieLabel: "Ambiance",
+    joueursMin: 2,
+    joueursMax: 8,
+    duree: "15 min",
+    age: "12+",
+    description: "Jeu d'association d'idées en deux équipes autour d'une grille de mots codés."
+  },
+  {
+    titre: "Concept - Kids Animaux",
+    categorie: "cooperatif",
+    categorieLabel: "Coopératif",
+    joueursMin: 2,
+    joueursMax: 10,
+    duree: "30 min",
+    age: "4+",
+    description: "Faites deviner des animaux en équipe en plaçant des pions sur les icônes illustrées du plateau."
+  },
+  {
+    titre: "Course Contre le Crime",
+    categorie: "cooperatif",
+    categorieLabel: "Coopératif",
+    joueursMin: 2,
+    joueursMax: 4,
+    duree: "30-60 min",
+    age: "7+",
+    description: "Jeu d'enquête coopératif où les joueurs unissent leurs indices pour arrêter les coupables."
+  },
+  {
+    titre: "Croque-Carotte",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 2,
+    joueursMax: 4,
+    duree: "30 min",
+    age: "4+",
+    description: "Course de lapins vers la carotte géante au sommet d'une colline pleine de trous pièges."
+  },
+  {
+    titre: "Deadlies",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 3,
+    joueursMax: 5,
+    duree: "30 min",
+    age: "8+",
+    description: "Jeu de cartes tactique de défausse et de combinaisons sur le thème des sept péchés capitaux."
+  },
+  {
+    titre: "Dékal",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 2,
+    joueursMax: 6,
+    duree: "10-20 min",
+    age: "7+",
+    description: "Jeu de cartes tactique consistant à construire une grille de nombres pour minimiser ses points."
+  },
+  {
+    titre: "Détective Charlie",
+    categorie: "cooperatif",
+    categorieLabel: "Coopératif",
+    joueursMin: 1,
+    joueursMax: 5,
+    duree: "30 min",
+    age: "7+",
+    description: "Menez l'enquête en équipe auprès des habitants de Mystèreville pour innocenter les suspects."
+  },
+  {
+    titre: "Draftosaurus",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 2,
+    joueursMax: 5,
+    duree: "15 min",
+    age: "8+",
+    description: "Jeu de draft rapide où chacun remplit les enclos de son parc à dinosaures."
+  },
+  {
+    titre: "Draftosaurus - Aerial Show",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 2,
+    joueursMax: 5,
+    duree: "15 min",
+    age: "8+",
+    description: "Extension pour Draftosaurus ajoutant les ptérodactyles et de nouvelles contraintes de placement."
+  },
+  {
+    titre: "Draftosaurus - Marina",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 2,
+    joueursMax: 5,
+    duree: "15 min",
+    age: "8+",
+    description: "Extension pour Draftosaurus introduisant les plésiosaures et le bassin aquatique du parc."
+  },
+  {
+    titre: "Esquissé?",
+    categorie: "ambiance",
+    categorieLabel: "Ambiance",
+    joueursMin: 4,
+    joueursMax: 6,
+    duree: "20 min",
+    age: "8+",
+    description: "Le jeu du téléphone arabe version dessin et devinettes garanti fous rires."
+  },
+  {
+    titre: "Fairy Tale Inn",
+    categorie: "strategie",
+    categorieLabel: "Stratégie",
+    joueursMin: 2,
+    joueursMax: 2,
+    duree: "15-30 min",
+    age: "8+",
+    description: "Jeu d'alignement pour deux joueurs dans l'univers des contes où l'on accueille des personnages dans son auberge."
+  },
+  {
+    titre: "Flowers",
+    categorie: "strategie",
+    categorieLabel: "Stratégie",
+    joueursMin: 1,
+    joueursMax: 4,
+    duree: "20 min",
+    age: "7+",
+    description: "Jeu de cartes tactique où l'on agence des fleurs par chiffres et couleurs pour créer les plus belles combinaisons."
+  },
+  {
+    titre: "Gagne ton papa !",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 1,
+    joueursMax: 2,
+    duree: "10 min",
+    age: "3+",
+    description: "Duel de rapidité et de logique où chaque joueur doit reconstituer son espace avec des pièces de bois avant l'autre."
+  },
+  {
+    titre: "Hamlet",
+    categorie: "strategie",
+    categorieLabel: "Stratégie",
+    joueursMin: 1,
+    joueursMax: 4,
+    duree: "60-90 min",
+    age: "10+",
+    description: "Jeu de construction de village et de gestion de ressources où les joueurs bâtissent ensemble une cité médiévale."
+  },
+  {
+    titre: "Happy City",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 2,
+    joueursMax: 5,
+    duree: "30 min",
+    age: "10+",
+    description: "Jeu de cartes accessible de construction de ville où il faut équilibrer revenus, habitants et bonheur."
+  },
+  {
+    titre: "Harmonies",
+    categorie: "strategie",
+    categorieLabel: "Stratégie",
+    joueursMin: 1,
+    joueursMax: 4,
+    duree: "30 min",
+    age: "10+",
+    description: "Créez des paysages en trois dimensions avec des jetons colorés pour accueillir différentes espèces animales."
+  },
+  {
+    titre: "Il était une fois... la vie",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 2,
+    joueursMax: 4,
+    duree: "20 min",
+    age: "6+",
+    description: "Jeu éducatif de questions-réponses pour découvrir le fonctionnement du corps humain en s'amusant."
+  },
+  {
+    titre: "Infernal Wagon",
+    categorie: "cooperatif",
+    categorieLabel: "Coopératif",
+    joueursMin: 2,
+    joueursMax: 5,
+    duree: "7 min",
+    age: "7+",
+    description: "Jeu de cartes coopératif en temps réel où l'équipe pose des rails à toute vitesse pour sortir d'une mine en danger."
+  },
+  {
+    titre: "IQ Fit",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 1,
+    joueursMax: 1,
+    duree: "20 min",
+    age: "6+",
+    description: "Casse-tête logique évolutif proposant de nombreux défis d'encastrement de pièces en 3D."
+  },
+  {
+    titre: "It's a Wonderful Kingdom",
+    categorie: "strategie",
+    categorieLabel: "Stratégie",
+    joueursMin: 1,
+    joueursMax: 2,
+    duree: "45-60 min",
+    age: "14+",
+    description: "Jeu de draft et de bluff pour deux joueurs dans un royaume médiéval-fantastique rempli de pièges et de choix."
+  },
+  {
+    titre: "Jeu de Pige Dans Le Lac",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 3,
+    joueursMax: 6,
+    duree: "15 min",
+    age: "4+",
+    description: "Jeu de cartes familial et accessible de collection d'animaux aquatiques."
+  },
+  {
+    titre: "King of Tokyo",
+    categorie: "ambiance",
+    categorieLabel: "Ambiance",
+    joueursMin: 2,
+    joueursMax: 6,
+    duree: "30 min",
+    age: "8+",
+    description: "Incarnez des monstres géants et lancez les dés pour régner sur Tokyo ou éliminer vos rivaux."
+  },
+  {
+    titre: "Kingdomino - Age of Giants",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 2,
+    joueursMax: 5,
+    duree: "20 min",
+    age: "8+",
+    description: "Extension pour Kingdomino et Queendomino ajoutant un cinquième joueur, des géants et de nouveaux défis."
+  },
+  {
+    titre: "Kudos",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 3,
+    joueursMax: 6,
+    duree: "10 min",
+    age: "8+",
+    description: "Jeu de cartes rapide basé sur la gestion de main et les combinaisons."
+  },
+  {
+    titre: "L'Assemblée des Vilains",
+    categorie: "ambiance",
+    categorieLabel: "Ambiance",
+    joueursMin: 6,
+    joueursMax: 12,
+    duree: "30 min",
+    age: "10+",
+    description: "Jeu d'ambiance à rôles secrets et déduction dans l'univers des méchants de Disney."
+  },
+  {
+    titre: "La Colline aux Feux Follets",
+    categorie: "cooperatif",
+    categorieLabel: "Coopératif",
+    joueursMin: 1,
+    joueursMax: 4,
+    duree: "20 min",
+    age: "5+",
+    description: "Faites rouler des billes lumineuses sur un plateau incliné pour guider ensemble les apprentis sorciers avant les sorcières."
+  },
+  {
+    titre: "La Scopette",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 2,
+    joueursMax: 6,
+    duree: "15-20 min",
+    age: "8+",
+    description: "Jeu de cartes familial dynamique basé sur la capture et les combinaisons."
+  },
+  {
+    titre: "Le conseil des 12",
+    categorie: "cooperatif",
+    categorieLabel: "Coopératif",
+    joueursMin: 2,
+    joueursMax: 4,
+    duree: "20-30 min",
+    age: "10+",
+    description: "Jeu de cartes coopératif dans un univers médiéval-fantastique."
+  },
+  {
+    titre: "Ligretto Bleu",
+    categorie: "ambiance",
+    categorieLabel: "Ambiance",
+    joueursMin: 2,
+    joueursMax: 4,
+    duree: "30 min",
+    age: "8+",
+    description: "Jeu de cartes frénétique en simultané où la rapidité et l'observation priment pour vider sa pile."
+  },
+  {
+    titre: "Linkx",
+    categorie: "strategie",
+    categorieLabel: "Stratégie",
+    joueursMin: 2,
+    joueursMax: 2,
+    duree: "1-10 min",
+    age: "6+",
+    description: "Jeu abstrait de connexion pour deux joueurs où il faut relier deux bords opposés du plateau."
+  },
+  {
+    titre: "Little Mime",
+    categorie: "cooperatif",
+    categorieLabel: "Coopératif",
+    joueursMin: 2,
+    joueursMax: 4,
+    duree: "10 min",
+    age: "2+",
+    description: "Premier jeu coopératif de mime et d'imitation d'animaux adapté aux tout-petits."
+  },
+  {
+    titre: "Little Observation",
+    categorie: "ambiance",
+    categorieLabel: "Ambiance",
+    joueursMin: 2,
+    joueursMax: 4,
+    duree: "10 min",
+    age: "2+",
+    description: "Jeu d'observation et de rapidité pour retrouver le papillon correspondant aux couleurs des dés."
+  },
+  {
+    titre: "Lockdown",
+    categorie: "strategie",
+    categorieLabel: "Stratégie",
+    joueursMin: 3,
+    joueursMax: 6,
+    duree: "60 min",
+    age: "14+",
+    description: "Jeu de survie semi-coopératif et de négociation dans un immeuble envahi par des zombies."
+  },
+  {
+    titre: "Luz",
+    categorie: "strategie",
+    categorieLabel: "Stratégie",
+    joueursMin: 3,
+    joueursMax: 5,
+    duree: "30 min",
+    age: "10+",
+    description: "Jeu de plis original où vous voyez les cartes de vos adversaires mais pas les vôtres."
+  },
+  {
+    titre: "Magic Maze",
+    categorie: "cooperatif",
+    categorieLabel: "Coopératif",
+    joueursMin: 1,
+    joueursMax: 8,
+    duree: "15 min",
+    age: "8+",
+    description: "Jeu coopératif frénétique en temps réel et en silence pour équiper et faire évader quatre héros d'un centre commercial."
+  },
+  {
+    titre: "MicroMacro Crime City",
+    categorie: "cooperatif",
+    categorieLabel: "Coopératif",
+    joueursMin: 1,
+    joueursMax: 4,
+    duree: "15-45 min",
+    age: "10+",
+    description: "Jeu d'enquête coopératif où vous scrutez une immense carte illustrée de la ville pour résoudre des crimes."
+  },
+  {
+    titre: "MicroMacro Crime City - Full House",
+    categorie: "cooperatif",
+    categorieLabel: "Coopératif",
+    joueursMin: 1,
+    joueursMax: 4,
+    duree: "15-45 min",
+    age: "10+",
+    description: "Deuxième boîte indépendante de la gamme MicroMacro proposant 16 nouvelles enquêtes sur un plan inédit."
+  },
+  {
+    titre: "MicroMacro Crime City - Showdown",
+    categorie: "cooperatif",
+    categorieLabel: "Coopératif",
+    joueursMin: 1,
+    joueursMax: 4,
+    duree: "15-45 min",
+    age: "10+",
+    description: "Quatrième opus indépendant de MicroMacro avec une nouvelle carte géante remplie de mystères à élucider."
+  },
+  {
+    titre: "MicroMacro Crime City - Tricks Town",
+    categorie: "cooperatif",
+    categorieLabel: "Coopératif",
+    joueursMin: 1,
+    joueursMax: 4,
+    duree: "15-45 min",
+    age: "10+",
+    description: "Nouvelle boîte indépendante d'enquêtes visuelles coopératives dans un quartier inédit de Crime City."
+  },
+  {
+    titre: "MicroMacro Kids - Le Parc Zinzin",
+    categorie: "cooperatif",
+    categorieLabel: "Coopératif",
+    joueursMin: 1,
+    joueursMax: 4,
+    duree: "30-45 min",
+    age: "7+",
+    description: "Version adaptée aux enfants du célèbre jeu d'observation coopératif au cœur d'un parc d'attractions."
+  },
+  {
+    titre: "Mille Sabords !",
+    categorie: "ambiance",
+    categorieLabel: "Ambiance",
+    joueursMin: 2,
+    joueursMax: 5,
+    duree: "30 min",
+    age: "8+",
+    description: "Jeu de dés et de stop ou encore sur le thème des pirates où il faut savoir s'arrêter avant de tirer trois têtes de mort."
+  },
+  {
+    titre: "Mini Family",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 2,
+    joueursMax: 4,
+    duree: "10 min",
+    age: "4+",
+    description: "Jeu de sept familles simplifié et illustré spécialement pensé pour les jeunes enfants."
+  },
+  {
+    titre: "Mon premier 1000 Bornes Pat'Patrouille",
+    categorie: "cooperatif",
+    categorieLabel: "Coopératif",
+    joueursMin: 1,
+    joueursMax: 4,
+    duree: "10 min",
+    age: "3+",
+    description: "Adaptation coopérative du classique 1000 Bornes dans l'univers de la Pat' Patrouille."
+  },
+  {
+    titre: "Nessos",
+    categorie: "ambiance",
+    categorieLabel: "Ambiance",
+    joueursMin: 3,
+    joueursMax: 6,
+    duree: "20 min",
+    age: "8+",
+    description: "Jeu de cartes et de bluff dans la mythologie grecque où l'on s'offre des amphores piégées."
+  },
+  {
+    titre: "Orichalque",
+    categorie: "strategie",
+    categorieLabel: "Stratégie",
+    joueursMin: 2,
+    joueursMax: 4,
+    duree: "45 min",
+    age: "12+",
+    description: "Explorez une île mythologique, combattez des créatures et forgez des médaillons pour bâtir votre cité."
+  },
+  {
+    titre: "Perlin Pinpin",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 2,
+    joueursMax: 5,
+    duree: "10 min",
+    age: "6+",
+    description: "Jeu de cartes rapide mêlant mémoire, calcul simple et rebondissements pour réveiller les princesses."
+  },
+  {
+    titre: "Petits Peuples",
+    categorie: "strategie",
+    categorieLabel: "Stratégie",
+    joueursMin: 2,
+    joueursMax: 4,
+    duree: "30-60 min",
+    age: "10+",
+    description: "Jeu de conquête et de majorité où vous développez votre peuple féerique et accomplit des objectifs secrets."
+  },
+  {
+    titre: "Pirates De Maracaïbo",
+    categorie: "strategie",
+    categorieLabel: "Stratégie",
+    joueursMin: 1,
+    joueursMax: 4,
+    duree: "60 min",
+    age: "12+",
+    description: "Sillonnez les Caraïbes, recrutez un équipage et améliorez votre navire pour accumuler trésors et renommée."
+  },
+  {
+    titre: "Pixies",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 2,
+    joueursMax: 5,
+    duree: "30 min",
+    age: "8+",
+    description: "Jeu de cartes tactique de collection et de construction de tableau peuplé de petites créatures de la nature."
+  },
+  {
+    titre: "Queendomino",
+    categorie: "strategie",
+    categorieLabel: "Stratégie",
+    joueursMin: 2,
+    joueursMax: 4,
+    duree: "30 min",
+    age: "8+",
+    description: "Version plus stratégique de Kingdomino ajoutant la gestion d'or, les chevaliers et la construction de bâtiments."
+  },
+  {
+    titre: "Raids",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 2,
+    joueursMax: 4,
+    duree: "45 min",
+    age: "8+",
+    description: "Jeu de plateau et de course sur le thème des Vikings où l'on collecte des richesses au fil de ses expéditions."
+  },
+  {
+    titre: "Roll'cube - Vendredi Tout Est Permis Avec Arthur",
+    categorie: "ambiance",
+    categorieLabel: "Ambiance",
+    joueursMin: 2,
+    joueursMax: 8,
+    duree: "30 min",
+    age: "12+",
+    description: "Jeu d'ambiance plein d'humour mêlant défis, mime et questions inspirées de l'émission télévisée."
+  },
+  {
+    titre: "Salade 2 Points",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 2,
+    joueursMax: 6,
+    duree: "20 min",
+    age: "8+",
+    description: "Jeu de cartes rapide de collection et de combinaison où les règles de score évoluent à chaque instant."
+  },
+  {
+    titre: "Shamans",
+    categorie: "strategie",
+    categorieLabel: "Stratégie",
+    joueursMin: 3,
+    joueursMax: 5,
+    duree: "30-60 min",
+    age: "10+",
+    description: "Jeu de cartes mêlant gestion de main, rôles secrets et affrontement entre chamanes d'un univers fantastique."
+  },
+  {
+    titre: "Skip-Bo",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 2,
+    joueursMax: 6,
+    duree: "30 min",
+    age: "7+",
+    description: "Jeu de cartes dynamique où il faut vider sa réserve en posant des suites numériques croissantes."
+  },
+  {
+    titre: "Skyjo",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 2,
+    joueursMax: 8,
+    duree: "15-45 min",
+    age: "8+",
+    description: "Jeu de cartes familial et malin où l'on cherche à obtenir le score le plus bas en retournant et échangeant ses cartes."
+  },
+  {
+    titre: "Solstis",
+    categorie: "strategie",
+    categorieLabel: "Stratégie",
+    joueursMin: 2,
+    joueursMax: 2,
+    duree: "15 min",
+    age: "8+",
+    description: "Jeu de tuiles et de construction de tableau pour deux joueurs autour d'une randonnée en montagne."
+  },
+  {
+    titre: "Spicy",
+    categorie: "ambiance",
+    categorieLabel: "Ambiance",
+    joueursMin: 2,
+    joueursMax: 6,
+    duree: "30 min",
+    age: "10+",
+    description: "Jeu de cartes et de bluff met en scène des chats gourmands rivalisant d'audace pour remporter la manche."
+  },
+  {
+    titre: "The Crew",
+    categorie: "cooperatif",
+    categorieLabel: "Coopératif",
+    joueursMin: 3,
+    joueursMax: 5,
+    duree: "20 min",
+    age: "10+",
+    description: "Jeu de plis coopératif spatial où l'équipage accomplit des missions sous contrainte de communication."
+  },
+  {
+    titre: "The Mind",
+    categorie: "cooperatif",
+    categorieLabel: "Coopératif",
+    joueursMin: 2,
+    joueursMax: 4,
+    duree: "15 min",
+    age: "8+",
+    description: "Jeu coopératif épuré où les joueurs posent leurs cartes dans l'ordre croissant sans parler ni se concerter."
+  },
+  {
+    titre: "Tiny Epic Zombies",
+    categorie: "cooperatif",
+    categorieLabel: "Coopératif",
+    joueursMin: 1,
+    joueursMax: 5,
+    duree: "30 min",
+    age: "14+",
+    description: "Jeu de plateau coopératif en format compact où vous survivez face à une invasion de zombies."
+  },
+  {
+    titre: "Trio",
+    categorie: "ambiance",
+    categorieLabel: "Ambiance",
+    joueursMin: 3,
+    joueursMax: 6,
+    duree: "15 min",
+    age: "7+",
+    description: "Jeu de cartes rapide de mémoire et de déduction où il faut retrouver trois cartes identiques."
+  },
+  {
+    titre: "Twin It!",
+    categorie: "ambiance",
+    categorieLabel: "Ambiance",
+    joueursMin: 2,
+    joueursMax: 6,
+    duree: "15 min",
+    age: "6+",
+    description: "Jeu d'observation et de réflexes frénétique où il faut repérer les paires de motifs identiques."
+  },
+  {
+    titre: "Uno",
+    categorie: "famille",
+    categorieLabel: "Famille",
+    joueursMin: 2,
+    joueursMax: 10,
+    duree: "30 min",
+    age: "7+",
+    description: "Grand classique familial de cartes basé sur les couleurs, les chiffres et les cartes action."
+  },
+  {
+    titre: "Vorex",
+    categorie: "strategie",
+    categorieLabel: "Stratégie",
+    joueursMin: 1,
+    joueursMax: 4,
+    duree: "30 min",
+    age: "10+",
+    description: "Jeu de placement de tuiles et de conquête où les plantes s'étendent et s'affrontent sur le plateau."
+  },
+  {
+    titre: "Yami",
+    categorie: "cooperatif",
+    categorieLabel: "Coopératif",
+    joueursMin: 2,
+    joueursMax: 4,
+    duree: "15-30 min",
+    age: "10+",
+    description: "Jeu de cartes et de placement de tuiles coopératif mêlant plis, prise de risque et communication restreinte."
+  }
+];
