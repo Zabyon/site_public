@@ -1,81 +1,84 @@
 <!doctype html>
 <html lang="fr">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Arcane Vallérois — Ludothèque</title>
-  <link rel="stylesheet" href="styles/Fixed_banner.css"/>
-  <link rel="stylesheet" href="styles/common.css" />
-  <link rel="stylesheet" href="styles/ludotheque.css" />
-</head>
-<body>
-  <header class="fixed-banner">
-    <a class="brand" href="/">
-      <img src="./assets/logo_hexag.webp" alt="Logo Arcane Vallérois" class="logo" />
-      <span>Arcane Vallérois</span>
-    </a>
-    <button id="menu-toggle-button" type="button" aria-expanded="false" aria-controls="fixed-sidebar">
-      Menu
-    </button>
-  </header>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Arcane Vallérois — Ludothèque</title>
+    <link rel="stylesheet" href="styles/Fixed_banner.css" />
+    <link rel="stylesheet" href="styles/common.css" />
+    <link rel="stylesheet" href="styles/ludotheque.css" />
+  </head>
+  <body>
+    <div class="fixed-banner">
+      <img src="./assets/logo_hexag.webp" alt="Logo" class="logo" />
+      <h1>Arcane Vallérois</h1>
+      <button id="menu-toggle-button" type="button" aria-expanded="false" aria-controls="fixed-sidebar">
+        ☰
+      </button>
+    </div>
 
-  <div class="main-layout">
-    <aside id="fixed-sidebar" class="fixed-sidebar" aria-label="Navigation principale">
+    <div class="main-layout">
+      <!-- Laisser vide : chargement-navbar.js injecte navigation.html ici -->
       <div id="banner-container"></div>
-    </aside>
 
-    <main class="main-content">
-      <section id="ludotheque" class="library-header" aria-labelledby="titre-ludotheque">
-        <h1 id="titre-ludotheque">La ludothèque de l'association</h1>
-        <p>Découvrez les jeux disponibles lors de nos séances.</p>
-
-        <div class="filters-bar" role="search">
-          <input
-            type="search"
-            id="game-search"
-            placeholder="Rechercher un jeu..."
-            aria-label="Rechercher un jeu"
-          />
-          <select id="filter-category" aria-label="Filtrer par catégorie">
-            <option value="all">Toutes les catégories</option>
-            <option value="strategie">Stratégie</option>
-            <option value="ambiance">Ambiance</option>
-            <option value="famille">Famille</option>
-            <option value="cooperatif">Coopératif</option>
-          </select>
-          <select id="filter-players" aria-label="Filtrer par nombre de joueurs">
-            <option value="all">Tous joueurs</option>
-            <option value="2">2 joueurs</option>
-            <option value="3-4">3 à 4 joueurs</option>
-            <option value="5+">5 joueurs et +</option>
-          </select>
+      <main class="main-content">
+        <div class="containerMid">
+          <img src="./assets/logo_hexag.webp" alt="Image représentant le logo" class="mainimg" />
         </div>
-        <p id="games-count" class="games-count" aria-live="polite"></p>
-      </section>
 
-      <section id="games-grid" class="games-grid" aria-label="Liste des jeux"></section>
+        <section id="ludotheque" class="library-header" aria-labelledby="titre-ludotheque">
+          <h2 id="titre-ludotheque">La ludothèque de l'association</h2>
+          <p>Découvrez les jeux disponibles lors de nos séances.</p>
 
-      <div class="load-more-wrap">
-        <button id="load-more-btn" type="button" class="btn-load-more" hidden>
-          Afficher plus de jeux
-        </button>
-      </div>
+          <div class="filters-bar" role="search">
+            <input
+              type="search"
+              id="game-search"
+              placeholder="Rechercher un jeu..."
+              aria-label="Rechercher un jeu"
+            />
+            <select id="filter-category" aria-label="Filtrer par catégorie">
+              <option value="all">Toutes les catégories</option>
+              <option value="strategie">Stratégie</option>
+              <option value="ambiance">Ambiance</option>
+              <option value="famille">Famille</option>
+              <option value="cooperatif">Coopératif</option>
+            </select>
+            <select id="filter-players" aria-label="Filtrer par nombre de joueurs">
+              <option value="all">Tous joueurs</option>
+              <option value="2">2 joueurs</option>
+              <option value="3-4">3 à 4 joueurs</option>
+              <option value="5+">5 joueurs et +</option>
+            </select>
+          </div>
+          <p id="games-count" class="games-count" aria-live="polite"></p>
+        </section>
 
-      <section id="adhesion" class="cta-banner" aria-labelledby="titre-adhesion">
-        <h2 id="titre-adhesion">Envie d'essayer ces jeux autour d'une table ?</h2>
-        <p>Rejoignez l'association pour participer aux séances.</p>
-        <a
-          href="https://framaforms.org/arcane-vallerois-pre-inscription-2026-2027-1772058971"
-          class="cta-adhesion"
-          rel="noopener noreferrer"
-        >
-          Je m'engage avec vous
-        </a>
-      </section>
-    </main>
-  </div>
+        <section id="games-grid" class="games-grid" aria-label="Liste des jeux"></section>
 
-  <script src="./scripts/chargement-navbar.js"></script>
-  <script src="./scripts/ludotheque.js"></script>
-</body>
+        <div class="load-more-wrap">
+          <button id="load-more-btn" type="button" class="btn-load-more" hidden>
+            Afficher plus de jeux
+          </button>
+        </div>
+
+        <section id="adhesion" class="cta-banner" aria-labelledby="titre-adhesion">
+          <h2 id="titre-adhesion">Envie d'essayer ces jeux autour d'une table ?</h2>
+          <p>Rejoignez l'association pour participer aux séances.</p>
+          <a
+            href="https://framaforms.org/arcane-vallerois-pre-inscription-2026-2027-1772058971"
+            class="btn btn-secondary"
+            rel="noopener noreferrer"
+            style="position: relative; background: linear-gradient(135deg, #BF953F, #FCF6BA, #B38728, #FBF5B7, #AA771C); color: #000000; border: 1px solid #AA771C; font-weight: bold;"
+          >
+            Je m'engage avec vous !
+            <span class="badge-notification">1</span>
+          </a>
+        </section>
+      </main>
+    </div>
+
+    <script src="./scripts/chargement-navbar.js"></script>
+    <script src="./scripts/ludotheque.js"></script>
+  </body>
 </html>
