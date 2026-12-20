@@ -10,6 +10,1406 @@
     "description": "Jeu éducatif d'observation et de rapidité pour retrouver des lettres."
   },
   {
+    "titre": "Pigeon Explosion",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 5,
+    "duree": "30 min",
+    "age": "8+",
+    "description": "Jeu de Cartes. Thèmes : Animaux, Humour, Pigeons. Mécanismes : Collection, Dans Ta Face, Élimination, Gestion de main."
+  },
+  {
+    "titre": "Crazy Birds",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 5,
+    "duree": "15 min",
+    "age": "8+",
+    "description": "Jeu de Cartes. Thèmes : Animaux, Oiseaux. Mécanismes : Collection, Draft."
+  },
+  {
+    "titre": "Flip 7 - Vengeance",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 3,
+    "joueursMax": 99,
+    "duree": "20 min",
+    "age": "8+",
+    "description": "Jeu de Cartes. Thèmes : Chiffres. Mécanismes : Chance & Hasard, Combinaison, Prise de risque, Stop ou encore."
+  },
+  {
+    "titre": "Toy Battle",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 2,
+    "duree": "15 min",
+    "age": "8+",
+    "description": "Jeu de plateau. Thèmes : Jouets. Mécanismes : Contrôle de zone, Majorité, Stratégie."
+  },
+  {
+    "titre": "Dungeon Fighter",
+    "categorie": "cooperatif",
+    "categorieLabel": "Coopératif",
+    "joueursMin": 1,
+    "joueursMax": 6,
+    "duree": "45 min",
+    "age": "7+",
+    "description": "Jeu de dés, Jeu de plateau, Jeu en solo. Thèmes : Aventure, Exploration, Fantastique, Humour, Médiéval. Mécanismes : Adresse & Dextérité, Chance & Hasard, Coopération, Jet De Dés."
+  },
+  {
+    "titre": "Go Nuts !",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "30 min",
+    "age": "7+",
+    "description": "Jeu de dés. Thèmes : Animaux, Chiens, Écureuils. Mécanismes : Jet De Dés, Stop ou encore."
+  },
+  {
+    "titre": "Pas Vu Pas Pris",
+    "categorie": "ambiance",
+    "categorieLabel": "Ambiance",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "30 min",
+    "age": "8+",
+    "description": "Jeu d'Ambiance, Jeu de plateau. Thèmes : Fantômes & Esprits, Habitation, Objets. Mécanismes : Bluff, Chance & Hasard, Déplacement, Jet De Dés."
+  },
+  {
+    "titre": "Pili Pili",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 8,
+    "duree": "20 min",
+    "age": "8+",
+    "description": "Jeu de Cartes. Thèmes : Alimentation. Mécanismes : Gestion de main, Pari, Plis."
+  },
+  {
+    "titre": "Star Wars Villainous - Power of the Dark Side",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "50 min",
+    "age": "10+",
+    "description": "Jeu de Cartes. Thèmes : Film & Série. Mécanismes : Gestion de main."
+  },
+  {
+    "titre": "Gold",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 5,
+    "duree": "15 min",
+    "age": "6+",
+    "description": "Jeu de Cartes. Thèmes : Far West, Mines. Mécanismes : Chance & Hasard, Collection, Élimination, Mémorisation, Observation."
+  },
+  {
+    "titre": "Anludim",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 5,
+    "duree": "30 — 60 min",
+    "age": "8+",
+    "description": "Jeu de Cartes. Thèmes : Chiffres, Magie & Sorcellerie. Mécanismes : Combinaison, Gestion de main, Placement De Cartes."
+  },
+  {
+    "titre": "Bröwl",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 5,
+    "duree": "15 min",
+    "age": "8+",
+    "description": "Jeu de Cartes. Thèmes : Fantasy. Mécanismes : Collection, Majorité, Pioche, Prise de risque."
+  },
+  {
+    "titre": "Chabyrinthe",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 1,
+    "joueursMax": 4,
+    "duree": "20 min",
+    "age": "6+",
+    "description": "Jeu de Cartes, Jeu en solo. Thèmes : Animaux, Humour. Mécanismes : Observation, Parcours, Placement De Tuiles."
+  },
+  {
+    "titre": "L'Âge de Pierre Junior",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "15 min",
+    "age": "5+",
+    "description": "Jeu de plateau. Thèmes : Préhistoire. Mécanismes : Collection, Développement, Mémorisation."
+  },
+  {
+    "titre": "Perlin Pinpin",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 5,
+    "duree": "10 min",
+    "age": "6+",
+    "description": "Jeu de Cartes. Thèmes : Chiffres, Médiéval Fantastique. Mécanismes : Affrontement Direct, Chance & Hasard, Mémorisation."
+  },
+  {
+    "titre": "Faraway - Sous Un Ciel D'Étoiles",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 6,
+    "duree": "20 min",
+    "age": "10+",
+    "description": "Jeu de Cartes. Thèmes : Folklore, Saisons. Mécanismes : Collection, Construction De Tableau, Gestion de main, Placement De Cartes."
+  },
+  {
+    "titre": "Piggy Piggy",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 6,
+    "duree": "15 — 30 min",
+    "age": "7+",
+    "description": "Jeu de Cartes. Thèmes : Animaux, Cochons. Mécanismes : Majorité."
+  },
+  {
+    "titre": "Talisman - Le Prophète",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 6,
+    "duree": "60 — 120 min",
+    "age": "14+",
+    "description": "Jeu de plateau. Thèmes : Aventure, Médiéval Fantastique. Mécanismes : Affrontement Direct, Chance & Hasard, Jet De Dés, Parcours, Pioche, Roleplay."
+  },
+  {
+    "titre": "6 qui Surprend !",
+    "categorie": "ambiance",
+    "categorieLabel": "Ambiance",
+    "joueursMin": 2,
+    "joueursMax": 10,
+    "duree": "45 min",
+    "age": "10+",
+    "description": "Jeu de Cartes. Thèmes : Abstrait, Animaux, Bovins, Chiffres. Mécanismes : Bluff, Choix simultanés, Déduction."
+  },
+  {
+    "titre": "7 Wonders",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 7,
+    "duree": "30 min",
+    "age": "10+",
+    "description": "Jeu de Cartes. Thèmes : Antiquité, Civilisations. Mécanismes : Choix simultanés, Combinaison, Draft, Gestion de main, Majorité, Prise de risque."
+  },
+  {
+    "titre": "7 Wonders Architects",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 7,
+    "duree": "25 min",
+    "age": "8+",
+    "description": "Jeu de Cartes. Thèmes : Antiquité, Architecture, Civilisations. Mécanismes : Collection, Draft."
+  },
+  {
+    "titre": "À tâtons !",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 1,
+    "joueursMax": 4,
+    "duree": "30 min",
+    "age": "4+",
+    "description": "Jeu de plateau, Jeu en solo. Thèmes : Fantastique. Mécanismes : Coopération."
+  },
+  {
+    "titre": "Abyss",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "45 min",
+    "age": "14+",
+    "description": "Jeu de Cartes, Jeu de plateau. Thèmes : Fantastique, Maritime, Mers & Océans, Mythologie, Science-fiction. Mécanismes : Collection, Combinaison, Enchères, Gestion de main, Pioche, Stop ou encore."
+  },
+  {
+    "titre": "Abyss - Kraken",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "45 min",
+    "age": "14+",
+    "description": "Jeu de Cartes, Jeu de plateau. Thèmes : Commerce, Fantastique, Maritime, Mers & Océans, Monstres & Créatures, Mythologie, Politique. Mécanismes : Collection, Combinaison, Enchères, Gestion de main, Pioche, Stop ou encore."
+  },
+  {
+    "titre": "Abyss - Leviathan",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 5,
+    "duree": "45 min",
+    "age": "14+",
+    "description": "Jeu de Cartes, Jeu de plateau. Thèmes : Fantastique, Maritime, Mers & Océans, Monstres & Créatures, Mythologie, Politique. Mécanismes : Collection, Combinaison, Enchères, Gestion de main, Pioche, Stop ou encore."
+  },
+  {
+    "titre": "Aeon's End",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 1,
+    "joueursMax": 4,
+    "duree": "60 — 120 min",
+    "age": "14+",
+    "description": "Jeu de Cartes, Jeu en solo. Thèmes : Médiéval Fantastique, Monstres & Créatures. Mécanismes : Coopération, Deck building, Gestion de main."
+  },
+  {
+    "titre": "Andor",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "60 min",
+    "age": "10+",
+    "description": "Jeu de plateau. Thèmes : Aventure, Médiéval Fantastique. Mécanismes : Campagne, Chance & Hasard, Contrat, Coopération, Déplacement, Exploration, Jet De Dés, Narration, Roleplay, Scénarios."
+  },
+  {
+    "titre": "Andor - Chada & Thorn",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 2,
+    "duree": "30 — 60 min",
+    "age": "10+",
+    "description": "Jeu de Cartes, Jeu de plateau. Thèmes : Fantastique, Les îles, Médiéval. Mécanismes : Choix multiples, Coopération, Deck building, Gestion de main, Narration, Parcours."
+  },
+  {
+    "titre": "Andor - Voyage vers le Nord",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "60 min",
+    "age": "10+",
+    "description": "Jeu de plateau. Thèmes : Aventure, Fantastique, Médiéval. Mécanismes : Chance & Hasard, Coopération, Déplacement, Narration, Points d'action."
+  },
+  {
+    "titre": "Ankh'or",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "30 min",
+    "age": "10+",
+    "description": "Jeu de plateau. Thèmes : Antiquité, Commerce, Construction, Egypte, Monuments. Mécanismes : Gestion."
+  },
+  {
+    "titre": "Azul",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "30 — 45 min",
+    "age": "8+",
+    "description": "Jeu de tuiles. Thèmes : Abstrait, Arts, Portugal, Renaissance. Mécanismes : Combinaison, Placement De Tuiles."
+  },
+  {
+    "titre": "Blanc Manger Coco",
+    "categorie": "ambiance",
+    "categorieLabel": "Ambiance",
+    "joueursMin": 3,
+    "joueursMax": 20,
+    "duree": "20 min",
+    "age": "18+",
+    "description": "Jeu d'Ambiance. Thèmes : Abstrait, Adulte, Humour, Sexe. Mécanismes : Vote."
+  },
+  {
+    "titre": "Blanc Manger Coco - La Geekerie",
+    "categorie": "ambiance",
+    "categorieLabel": "Ambiance",
+    "joueursMin": 3,
+    "joueursMax": 99,
+    "duree": "20 min",
+    "age": "16+",
+    "description": "Jeu d'Ambiance. Thèmes : Abstrait, Adulte, Humour, Sports. Mécanismes : Logique."
+  },
+  {
+    "titre": "Blanc Manger Coco - La Pilule",
+    "categorie": "ambiance",
+    "categorieLabel": "Ambiance",
+    "joueursMin": 3,
+    "joueursMax": 20,
+    "duree": "20 min",
+    "age": "16+",
+    "description": "Jeu d'Ambiance. Thèmes : Abstrait, Adulte, Humour, Sports. Mécanismes : Logique."
+  },
+  {
+    "titre": "Blanc Manger Coco - Pot de Départ",
+    "categorie": "ambiance",
+    "categorieLabel": "Ambiance",
+    "joueursMin": 3,
+    "joueursMax": 20,
+    "duree": "20 min",
+    "age": "16+",
+    "description": "Jeu d'Ambiance. Thèmes : Abstrait, Adulte, Humour, Sports. Mécanismes : Logique."
+  },
+  {
+    "titre": "Bohnanza",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 5,
+    "duree": "60 min",
+    "age": "12+",
+    "description": "Jeu de Cartes. Thèmes : Commerce, Fruits & légumes. Mécanismes : Collection, Échange & Troc, Gestion de main."
+  },
+  {
+    "titre": "C'est Moi Le Plus Fort ! - Spidey et ses Amis Extraordinaires",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "10 — 20 min",
+    "age": "3+",
+    "description": "Jeu de Cartes. Thèmes : Super-héros. Mécanismes : Chance & Hasard."
+  },
+  {
+    "titre": "Cartaventura - Caravanes",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 1,
+    "joueursMax": 6,
+    "duree": "60 min",
+    "age": "10+",
+    "description": "Jeu de Cartes, Jeu en solo. Thèmes : Aventure, Désert. Mécanismes : Coopération, Gestion de main, Scénarios."
+  },
+  {
+    "titre": "Cartaventura Odyssée - Le trésor de Libertalia",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 1,
+    "joueursMax": 6,
+    "duree": "20 min",
+    "age": "6+",
+    "description": "Jeu de Cartes, Jeu en solo. Thèmes : Aventure, Exploration, Pirates. Mécanismes : Narration, Scénarios."
+  },
+  {
+    "titre": "Catan - Duel",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 2,
+    "duree": "60 — 75 min",
+    "age": "12+",
+    "description": "Jeu de Cartes, Jeu de dés. Thèmes : Civilisations, Médiéval. Mécanismes : Chance & Hasard, Construction, Stratégie."
+  },
+  {
+    "titre": "Citadelles",
+    "categorie": "ambiance",
+    "categorieLabel": "Ambiance",
+    "joueursMin": 2,
+    "joueursMax": 7,
+    "duree": "30 — 60 min",
+    "age": "10+",
+    "description": "Jeu de Cartes. Thèmes : Médiéval Fantastique. Mécanismes : Bluff, Choix multiples, Choix simultanés, Construction, Draft, Gestion de main."
+  },
+  {
+    "titre": "Codenames",
+    "categorie": "ambiance",
+    "categorieLabel": "Ambiance",
+    "joueursMin": 2,
+    "joueursMax": 99,
+    "duree": "15 min",
+    "age": "12+",
+    "description": "Jeu d'Ambiance. Thèmes : Espionnage, Lettres, Vocabulaire. Mécanismes : Association d'idées, Équipes, Prise de risque."
+  },
+  {
+    "titre": "Courtisans",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 5,
+    "duree": "20 — 30 min",
+    "age": "8+",
+    "description": "Jeu de Cartes. Thèmes : Médiéval, Royauté. Mécanismes : Chance & Hasard, Choix multiples, Collection, Dans Ta Face, Majorité, Placement De Cartes."
+  },
+  {
+    "titre": "Cranium Black",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 4,
+    "joueursMax": 99,
+    "duree": "30 min",
+    "age": "12+",
+    "description": "Jeu de Cartes. Thèmes : Humour, Vie quotidienne. Mécanismes : Créativité & Imagination, Déduction, Dessin, Mime & Imitation, Observation, Sculpture."
+  },
+  {
+    "titre": "Croque-Carotte",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "30 min",
+    "age": "4+",
+    "description": "Jeu de plateau. Thèmes : Alimentation, Animaux. Mécanismes : Observation, Rapidité."
+  },
+  {
+    "titre": "Dice Throne - As de la gâchette vs Samouraï - Saison 2",
+    "categorie": "cooperatif",
+    "categorieLabel": "Coopératif",
+    "joueursMin": 2,
+    "joueursMax": 6,
+    "duree": "30 min",
+    "age": "8+",
+    "description": "Jeu de Cartes, Jeu de dés. Thèmes : Aventure, Fantastique. Mécanismes : Affrontement Direct, Asymétrie, Coopération, Jet De Dés."
+  },
+  {
+    "titre": "Dice Throne - Pirate Maudite vs Artificier - Saison 2",
+    "categorie": "cooperatif",
+    "categorieLabel": "Coopératif",
+    "joueursMin": 2,
+    "joueursMax": 2,
+    "duree": "60 — 120 min",
+    "age": "14+",
+    "description": "Jeu de Cartes, Jeu de dés. Thèmes : Aventure, Fantastique. Mécanismes : Affrontement Direct, Asymétrie, Coopération, Jet De Dés."
+  },
+  {
+    "titre": "Dice Throne - Séraphine vs Reine Vampire - Saison 2",
+    "categorie": "cooperatif",
+    "categorieLabel": "Coopératif",
+    "joueursMin": 2,
+    "joueursMax": 2,
+    "duree": "60 — 120 min",
+    "age": "14+",
+    "description": "Jeu de Cartes, Jeu de dés. Thèmes : Aventure, Fantastique. Mécanismes : Affrontement Direct, Asymétrie, Coopération, Jet De Dés."
+  },
+  {
+    "titre": "Dice Throne Aventures",
+    "categorie": "cooperatif",
+    "categorieLabel": "Coopératif",
+    "joueursMin": 1,
+    "joueursMax": 4,
+    "duree": "60 — 120 min",
+    "age": "10+",
+    "description": "Jeu de Cartes, Jeu de dés, Jeu en solo. Thèmes : Aventure, Fantastique. Mécanismes : Affrontement Direct, Combinaison, Coopération, Jet De Dés."
+  },
+  {
+    "titre": "Dobble",
+    "categorie": "ambiance",
+    "categorieLabel": "Ambiance",
+    "joueursMin": 2,
+    "joueursMax": 8,
+    "duree": "10 min",
+    "age": "6+",
+    "description": "Jeu d'Ambiance, Jeu de Cartes. Thèmes : Humour. Mécanismes : Affrontement Direct, Association d'idées, Observation, Rapidité, Simultanéité."
+  },
+  {
+    "titre": "Dragomino",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "15 min",
+    "age": "5+",
+    "description": "Jeu de tuiles. Thèmes : Dragons, Fantastique, Médiéval. Mécanismes : Construction, Placement De Tuiles."
+  },
+  {
+    "titre": "Dune Imperium",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 1,
+    "joueursMax": 4,
+    "duree": "60 — 120 min",
+    "age": "14+",
+    "description": "Jeu de plateau, Jeu en solo. Thèmes : Désert, Film & Série, Littérature, Politique, Science-fiction. Mécanismes : Affrontement Direct, Deck building, Enchères, Gestion de main, Majorité, Placement d'Ouvriers."
+  },
+  {
+    "titre": "Esquissé?",
+    "categorie": "ambiance",
+    "categorieLabel": "Ambiance",
+    "joueursMin": 4,
+    "joueursMax": 8,
+    "duree": "30 min",
+    "age": "8+",
+    "description": "Jeu à Griffonner, Jeu d'Ambiance. Thèmes : Humour, Vie quotidienne. Mécanismes : Dessin, Papier & Crayon."
+  },
+  {
+    "titre": "Everdell",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 1,
+    "joueursMax": 4,
+    "duree": "60 min",
+    "age": "10+",
+    "description": "Jeu de Cartes, Jeu de plateau, Jeu en solo. Thèmes : Animaux, Fantastique, Immobilier, Nature, Saisons, Ville. Mécanismes : Construction, Gestion de main, Gestion de ressources, Placement d'Ouvriers."
+  },
+  {
+    "titre": "Exploding Kittens",
+    "categorie": "ambiance",
+    "categorieLabel": "Ambiance",
+    "joueursMin": 2,
+    "joueursMax": 5,
+    "duree": "20 min",
+    "age": "7+",
+    "description": "Jeu d'Ambiance, Jeu de Cartes. Thèmes : Animaux, Chats, Humour. Mécanismes : Chance & Hasard, Combinaison, Élimination, Gestion de main."
+  },
+  {
+    "titre": "Faraway",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 6,
+    "duree": "25 min",
+    "age": "10+",
+    "description": "Jeu de Cartes. Thèmes : Folklore, Saisons. Mécanismes : Collection, Construction De Tableau, Gestion de main, Placement De Cartes."
+  },
+  {
+    "titre": "Flip 7",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 3,
+    "joueursMax": 18,
+    "duree": "20 min",
+    "age": "8+",
+    "description": "Jeu de Cartes. Thèmes : Chiffres. Mécanismes : Chance & Hasard, Combinaison, Prise de risque, Stop ou encore."
+  },
+  {
+    "titre": "Gagne Ton Papa !",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 1,
+    "joueursMax": 2,
+    "duree": "10 min",
+    "age": "3+",
+    "description": "Jeu de plateau, Jeu en solo. Thèmes : Abstrait, Couleurs, Formes. Mécanismes : Adresse & Dextérité, Combinaison, Logique, Observation, Placement De Tuiles, Rapidité."
+  },
+  {
+    "titre": "Ghost Stories",
+    "categorie": "cooperatif",
+    "categorieLabel": "Coopératif",
+    "joueursMin": 1,
+    "joueursMax": 4,
+    "duree": "60 min",
+    "age": "12+",
+    "description": "Jeu de plateau, Jeu en solo. Thèmes : Arts martiaux, Asie, Chine, Fantastique, Fantômes & Esprits, Horreur. Mécanismes : Chance & Hasard, Coopération, Plateau modulaire, Roleplay."
+  },
+  {
+    "titre": "Gigi Longcou",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "10 min",
+    "age": "3+",
+    "description": "Jeu de tuiles. Thèmes : Animaux. Mécanismes : Chance & Hasard, Collection."
+  },
+  {
+    "titre": "Gone fishing",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 1,
+    "joueursMax": 4,
+    "duree": "10 min",
+    "age": "5+",
+    "description": "Jeu D'Adresse, Jeu en solo. Thèmes : Pêche. Mécanismes : Adresse & Dextérité, Magnétisme."
+  },
+  {
+    "titre": "Happy Hour",
+    "categorie": "ambiance",
+    "categorieLabel": "Ambiance",
+    "joueursMin": 3,
+    "joueursMax": 10,
+    "duree": "20 min",
+    "age": "18+",
+    "description": "Jeu à boire, Jeu d'Ambiance, Jeu de Cartes. Thèmes : Adulte, Alcool, Fête. Mécanismes : Défis."
+  },
+  {
+    "titre": "Here to Slay - Préparez-vous à faire un CARNAGE !",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 6,
+    "duree": "30 — 60 min",
+    "age": "10+",
+    "description": "Jeu de Cartes. Thèmes : Animaux, Médiéval Fantastique. Mécanismes : Affrontement Direct, Gestion de main."
+  },
+  {
+    "titre": "Here to Slay - Berserkers & Nécromanciens",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 6,
+    "duree": "30 — 60 min",
+    "age": "14+",
+    "description": "Jeu de Cartes. Thèmes : Animaux, Fantastique, Médiéval. Mécanismes : Affrontement Direct, Gestion de main."
+  },
+  {
+    "titre": "Here to Slay - Bretteurs & Druides",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 6,
+    "duree": "30 — 60 min",
+    "age": "14+",
+    "description": "Jeu de Cartes. Thèmes : Animaux, Fantastique, Médiéval. Mécanismes : Affrontement Direct, Gestion de main."
+  },
+  {
+    "titre": "Hero Realms",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "20 min",
+    "age": "12+",
+    "description": "Jeu de Cartes. Thèmes : Médiéval Fantastique. Mécanismes : Affrontement Direct, Deck building."
+  },
+  {
+    "titre": "Hero Realms - La Ruine de Thandar",
+    "categorie": "cooperatif",
+    "categorieLabel": "Coopératif",
+    "joueursMin": 1,
+    "joueursMax": 4,
+    "duree": "30 min",
+    "age": "12+",
+    "description": "Jeu de Cartes, Jeu en solo. Thèmes : Médiéval Fantastique. Mécanismes : Coopération, Deck building."
+  },
+  {
+    "titre": "Héros de Thargos - Cursed Empire",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 1,
+    "joueursMax": 2,
+    "duree": "60 — 120 min",
+    "age": "14+",
+    "description": "Jeu de Cartes, Jeu en solo. Thèmes : Fantastique, Médiéval. Mécanismes : Coopération, Draft, Gestion de main."
+  },
+  {
+    "titre": "Hop La Banana",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 5,
+    "duree": "30 min",
+    "age": "4+",
+    "description": "Thèmes : Animaux, Singes. Mécanismes : Rapidité."
+  },
+  {
+    "titre": "Imhotep - Le Duel",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 2,
+    "duree": "30 — 60 min",
+    "age": "10+",
+    "description": "Jeu de plateau. Thèmes : Antiquité, Egypte, Monuments. Mécanismes : Construction, Placement Stratégique."
+  },
+  {
+    "titre": "Jaipur",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 2,
+    "duree": "30 min",
+    "age": "10+",
+    "description": "Jeu de Cartes. Thèmes : Asie, Chameaux & Dromadaires, Commerce, Inde. Mécanismes : Combinaison, Défausse, Gestion de main."
+  },
+  {
+    "titre": "Kalifiko",
+    "categorie": "ambiance",
+    "categorieLabel": "Ambiance",
+    "joueursMin": 3,
+    "joueursMax": 8,
+    "duree": "30 min",
+    "age": "8+",
+    "description": "Jeu d'Ambiance. Thèmes : Absurde, Humour, Objets. Mécanismes : Association d'idées, Rapidité."
+  },
+  {
+    "titre": "L'alphabet - Lettres, Braille Et Langue Des Signes !",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 5,
+    "duree": "15 — 30 min",
+    "age": "3+",
+    "description": "Jeu de plateau. Thèmes : Animaux, Lettres. Mécanismes : Lettres."
+  },
+  {
+    "titre": "La Bonne Paye",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 6,
+    "duree": "30 min",
+    "age": "8+",
+    "description": "Jeu de plateau. Thèmes : Bourse & Finances, Commerce, Économie. Mécanismes : Draft, Échange & Troc, Enchères, Gestion, Jet De Dés, Négociation."
+  },
+  {
+    "titre": "La Colline aux Feux Follets",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 1,
+    "joueursMax": 4,
+    "duree": "20 min",
+    "age": "5+",
+    "description": "Jeu de plateau, Jeu en solo. Thèmes : Magie & Sorcellerie. Mécanismes : Chance & Hasard, Coopération, Équipes, Parcours."
+  },
+  {
+    "titre": "La planche des pirates - Défense de tomber",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "15 min",
+    "age": "5+",
+    "description": "Jeu de plateau. Thèmes : Éléphants, Pirates. Mécanismes : Chance & Hasard, Stop ou encore."
+  },
+  {
+    "titre": "La Quête des Terres du Milieu",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "120 min",
+    "age": "13+",
+    "description": "Jeu de plateau."
+  },
+  {
+    "titre": "Las Vegas",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 5,
+    "duree": "25 min",
+    "age": "8+",
+    "description": "Jeu de dés. Thèmes : Bourse & Finances, Casino. Mécanismes : Chance & Hasard, Collection, Jet De Dés, Majorité."
+  },
+  {
+    "titre": "Le Seigneur des Anneaux - Duel pour la Terre du Milieu",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 2,
+    "duree": "30 min",
+    "age": "10+",
+    "description": "Jeu de Cartes. Thèmes : Fantasy, Littérature. Mécanismes : Affrontement Direct, Collection, Contrôle de zone, Majorité, Prise de risque."
+  },
+  {
+    "titre": "Le Trésor des Lutins",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "20 min",
+    "age": "4+",
+    "description": "Jeu de plateau, Jeu de tuiles. Thèmes : Dragons, Fées & lutins. Mécanismes : Chance & Hasard, Coopération, Parcours, Placement De Tuiles."
+  },
+  {
+    "titre": "Le Verger - Édition Anniversaire - 35 Years",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 8,
+    "duree": "30 min",
+    "age": "3+",
+    "description": "Jeu de plateau. Thèmes : Animaux, Corbeaux, Fruits & légumes, Oiseaux. Mécanismes : Chance & Hasard, Collection, Coopération."
+  },
+  {
+    "titre": "Les 7 Familles Marvel",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "15 min",
+    "age": "5+",
+    "description": "Jeu de Cartes. Thèmes : Comics, Super-héros. Mécanismes : Chance & Hasard, Collection, Mémorisation."
+  },
+  {
+    "titre": "Les Aventuriers du Rail - Europe",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 5,
+    "duree": "40 min",
+    "age": "8+",
+    "description": "Jeu de plateau. Thèmes : Trains, Transport & voyage. Mécanismes : Collection, Connexion, Objectif secret, Pioche."
+  },
+  {
+    "titre": "Les Ruines Perdues de Narak",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 1,
+    "joueursMax": 4,
+    "duree": "60 — 120 min",
+    "age": "12+",
+    "description": "Jeu de plateau, Jeu en solo. Thèmes : Archéologie, Exploration, Jungle, Monstres & Créatures. Mécanismes : Deck building, Exploration, Placement d'Ouvriers."
+  },
+  {
+    "titre": "Living Forest",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "40 min",
+    "age": "10+",
+    "description": "Jeu de Cartes. Thèmes : Animaux, Arbres, Fantastique, Nature. Mécanismes : Deck building, Gestion de main, Placement De Tuiles, Stop ou encore."
+  },
+  {
+    "titre": "Living Forest - Kodama",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 1,
+    "joueursMax": 4,
+    "duree": "40 min",
+    "age": "10+",
+    "description": "Jeu de Cartes, Jeu en solo. Thèmes : Animaux, Arbres, Fantastique, Nature. Mécanismes : Deck building, Gestion de main, Stop ou encore."
+  },
+  {
+    "titre": "Lobo 77",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 8,
+    "duree": "30 min",
+    "age": "8+",
+    "description": "Jeu de Cartes. Thèmes : Chiffres. Mécanismes : Calcul."
+  },
+  {
+    "titre": "Logic! Games - Les Acrobasticots",
+    "categorie": "enquete",
+    "categorieLabel": "Enquête / Escape",
+    "joueursMin": 1,
+    "joueursMax": 1,
+    "duree": "30 min",
+    "age": "5+",
+    "description": "Casse-tête, Jeu en solo. Thèmes : Abstrait, Animaux. Mécanismes : Logique."
+  },
+  {
+    "titre": "Loony Quest",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 5,
+    "duree": "20 min",
+    "age": "8+",
+    "description": "Jeu de plateau. Thèmes : Fantastique, Jeu vidéo. Mécanismes : Adresse & Dextérité, Dessin, Observation, Parcours, Prise de risque."
+  },
+  {
+    "titre": "Magic School",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 1,
+    "joueursMax": 6,
+    "duree": "30 min",
+    "age": "5+",
+    "description": "Jeu de Cartes, Jeu en solo. Thèmes : Magie & Sorcellerie, Scolarité. Mécanismes : Association d'idées, Coopération, Mémorisation, Observation."
+  },
+  {
+    "titre": "Mes Premiers Jeux - Théo le Pompier",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 1,
+    "joueursMax": 4,
+    "duree": "10 min",
+    "age": "2+",
+    "description": "Jeu de plateau, Jeu en solo. Thèmes : Pompiers. Mécanismes : Mémorisation."
+  },
+  {
+    "titre": "Miniquest",
+    "categorie": "cooperatif",
+    "categorieLabel": "Coopératif",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "30 min",
+    "age": "8+",
+    "description": "Jeu de plateau. Thèmes : Fantastique, Médiéval. Mécanismes : Affrontement Direct, Coopération, Prise de risque."
+  },
+  {
+    "titre": "Minivilles",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "30 min",
+    "age": "7+",
+    "description": "Jeu de Cartes, Jeu de dés. Thèmes : Commerce, Construction, Immobilier, Ville. Mécanismes : Chance & Hasard, Combinaison, Gestion, Jet De Dés."
+  },
+  {
+    "titre": "Minivilles - 5-6 joueurs",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 6,
+    "duree": "30 min",
+    "age": "7+",
+    "description": "Jeu de Cartes, Jeu de dés. Thèmes : Immobilier, Ville. Mécanismes : Chance & Hasard, Combinaison, Gestion, Gestion de main, Jet De Dés."
+  },
+  {
+    "titre": "Minivilles - Green Valley",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "30 min",
+    "age": "7+",
+    "description": "Jeu de dés. Thèmes : Ville. Mécanismes : Chance & Hasard, Combinaison, Jet De Dés."
+  },
+  {
+    "titre": "Minivilles Marina",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "30 min",
+    "age": "7+",
+    "description": "Jeu de Cartes, Jeu de dés. Thèmes : Ville. Mécanismes : Combinaison, Jet De Dés."
+  },
+  {
+    "titre": "Mino Dice",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 3,
+    "joueursMax": 6,
+    "duree": "30 min",
+    "age": "8+",
+    "description": "Jeu de dés. Thèmes : Grèce, Mythologie. Mécanismes : Chance & Hasard, Combinaison, Jet De Dés, Plis, Prise de risque."
+  },
+  {
+    "titre": "Mon jeu de Cherche et Trouve Géant - Au Pays des contes",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 8,
+    "duree": "15 min",
+    "age": "4+",
+    "description": "Jeu de Cartes. Thèmes : Animaux, Transport & voyage. Mécanismes : Observation, Rapidité."
+  },
+  {
+    "titre": "Mon premier 1000 Bornes Pat'Patrouille",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 1,
+    "joueursMax": 4,
+    "duree": "10 min",
+    "age": "3+",
+    "description": "Jeu de Cartes, Jeu en solo. Thèmes : Dessin animé. Mécanismes : Coopération."
+  },
+  {
+    "titre": "Munchkin Zombies",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 3,
+    "joueursMax": 6,
+    "duree": "90 min",
+    "age": "10+",
+    "description": "Jeu de Cartes. Thèmes : Exploration, Humour, Zombies & Morts Vivants. Mécanismes : Jet De Dés."
+  },
+  {
+    "titre": "Munchkin Zombies 2 - Ça Zigouille À Tour De Bras",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 6,
+    "duree": "60 min",
+    "age": "10+",
+    "description": "Jeu de Cartes. Thèmes : Humour, Zombies & Morts Vivants."
+  },
+  {
+    "titre": "Mystery House",
+    "categorie": "cooperatif",
+    "categorieLabel": "Coopératif",
+    "joueursMin": 1,
+    "joueursMax": 5,
+    "duree": "60 min",
+    "age": "14+",
+    "description": "Jeu de plateau, Jeu en solo. Thèmes : Enquêtes & Mystères. Mécanismes : Coopération, Déduction, Énigme, Logique."
+  },
+  {
+    "titre": "Mystery House - Le seigneur du labyrinthe",
+    "categorie": "cooperatif",
+    "categorieLabel": "Coopératif",
+    "joueursMin": 1,
+    "joueursMax": 5,
+    "duree": "60 min",
+    "age": "14+",
+    "description": "Jeu de plateau, Jeu en solo. Thèmes : Enquêtes & Mystères. Mécanismes : Coopération, Déduction, Énigme, Logique."
+  },
+  {
+    "titre": "Mystery House - Perdus dans l'Espace",
+    "categorie": "cooperatif",
+    "categorieLabel": "Coopératif",
+    "joueursMin": 1,
+    "joueursMax": 5,
+    "duree": "60 min",
+    "age": "14+",
+    "description": "Jeu de plateau, Jeu en solo. Thèmes : Enquêtes & Mystères. Mécanismes : Coopération, Déduction, Énigme, Logique, Puzzle."
+  },
+  {
+    "titre": "Mystery House - Portrait de Famille",
+    "categorie": "cooperatif",
+    "categorieLabel": "Coopératif",
+    "joueursMin": 1,
+    "joueursMax": 5,
+    "duree": "60 min",
+    "age": "14+",
+    "description": "Jeu de plateau, Jeu en solo. Thèmes : Enquêtes & Mystères. Mécanismes : Coopération, Déduction, Énigme, Logique."
+  },
+  {
+    "titre": "Mystery House - Retour à Tombstone",
+    "categorie": "enquete",
+    "categorieLabel": "Enquête / Escape",
+    "joueursMin": 1,
+    "joueursMax": 5,
+    "duree": "30 — 60 min",
+    "age": "12+",
+    "description": "Escape Game, Jeu en solo. Thèmes : Far West. Mécanismes : Énigme, Observation."
+  },
+  {
+    "titre": "Nagaraja",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 2,
+    "duree": "30 min",
+    "age": "9+",
+    "description": "Jeu de Cartes, Jeu de dés, Jeu de plateau. Thèmes : Archéologie, Exploration, Inde, Labyrinthe. Mécanismes : Choix simultanés, Course, Déplacement, Gestion de main, Jet De Dés, Parcours."
+  },
+  {
+    "titre": "Nom d'un renard !",
+    "categorie": "enquete",
+    "categorieLabel": "Enquête / Escape",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "20 min",
+    "age": "5+",
+    "description": "Jeu D'Enquête, Jeu de plateau. Thèmes : Animaux, Enquêtes & Mystères, Polar, Poules, Renards. Mécanismes : Chance & Hasard, Coopération, Déduction, Déplacement, Élimination, Jet De Dés, Logique."
+  },
+  {
+    "titre": "Opération Noisettes",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 1,
+    "joueursMax": 4,
+    "duree": "30 min",
+    "age": "3+",
+    "description": "Jeu de plateau, Jeu en solo. Thèmes : Animaux, Nature. Mécanismes : Adresse & Dextérité, Coopération, Jet De Dés."
+  },
+  {
+    "titre": "Pandémie - Contagion",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 5,
+    "duree": "30 min",
+    "age": "10+",
+    "description": "Jeu de Cartes. Thèmes : Catastrophe, Colonisation, Contemporain, Médical, Santé, Science-fiction. Mécanismes : Affrontement Direct, Déplacement, Points d'action, Stratégie."
+  },
+  {
+    "titre": "Perudo",
+    "categorie": "ambiance",
+    "categorieLabel": "Ambiance",
+    "joueursMin": 2,
+    "joueursMax": 6,
+    "duree": "20 min",
+    "age": "8+",
+    "description": "Jeu de dés. Thèmes : Abstrait, Amérique Latine. Mécanismes : Bluff, Calcul, Chance & Hasard, Collection, Élimination, Enchères, Jet De Dés, Prise de risque."
+  },
+  {
+    "titre": "Pillards de la mer du Nord",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "70 min",
+    "age": "12+",
+    "description": "Jeu de plateau. Thèmes : Maritime, Médiéval, Vikings. Mécanismes : Collection, Combinaison, Placement d'Ouvriers."
+  },
+  {
+    "titre": "Pillards de la Mer du Nord - Champs de Gloire",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 5,
+    "duree": "60 — 120 min",
+    "age": "12+",
+    "description": "Jeu de plateau. Thèmes : Guerre, Maritime, Vikings. Mécanismes : Capture, Conquête, Course, Gestion."
+  },
+  {
+    "titre": "Pillards de la Mer du Nord - Taverne des Héros",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 5,
+    "duree": "60 — 120 min",
+    "age": "12+",
+    "description": "Jeu de plateau. Thèmes : Médiéval, Vikings. Mécanismes : Conquête, Course, Gestion."
+  },
+  {
+    "titre": "Pixies",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 5,
+    "duree": "30 min",
+    "age": "8+",
+    "description": "Jeu de Cartes. Thèmes : Animaux, Chiffres, Nature. Mécanismes : Affrontement Direct, Collection, Construction De Tableau."
+  },
+  {
+    "titre": "POW!",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 5,
+    "duree": "20 min",
+    "age": "8+",
+    "description": "Jeu de dés, Jeu de plateau. Thèmes : Humour, Super-héros. Mécanismes : Stop ou encore."
+  },
+  {
+    "titre": "Res Arcana",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "20 — 60 min",
+    "age": "12+",
+    "description": "Jeu de Cartes. Thèmes : Fantastique, Magie & Sorcellerie, Médiéval. Mécanismes : Draft, Gestion de main."
+  },
+  {
+    "titre": "Res Arcana - Lux et Tenebrae",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 5,
+    "duree": "20 — 60 min",
+    "age": "12+",
+    "description": "Jeu de Cartes. Thèmes : Fantastique. Mécanismes : Combinaison, Draft, Gestion de main."
+  },
+  {
+    "titre": "Runebound - 3e Édition",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "120 — 180 min",
+    "age": "14+",
+    "description": "Jeu de figurines. Thèmes : Dragons, Fantasy, Médiéval. Mécanismes : Affrontement Direct, Déplacement, Jet De Dés, Stratégie."
+  },
+  {
+    "titre": "Runebound - Liens Indissolubles - 3e Édition",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "120 — 180 min",
+    "age": "14+",
+    "description": "Jeu de figurines. Thèmes : Fantastique, Médiéval. Mécanismes : Affrontement Direct, Déplacement, Jet De Dés, Stratégie."
+  },
+  {
+    "titre": "Saboteur - Les mineurs contre-attaquent !",
+    "categorie": "ambiance",
+    "categorieLabel": "Ambiance",
+    "joueursMin": 2,
+    "joueursMax": 12,
+    "duree": "30 min",
+    "age": "8+",
+    "description": "Jeu de Cartes. Thèmes : Mines, Nains, Pierres Précieuses. Mécanismes : Bluff, Connexion, Équipes, Exploration, Placement De Cartes, Plateau modulaire, Rôle secret, Semi-coopération."
+  },
+  {
+    "titre": "Sea Salt & Paper",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "30 min",
+    "age": "8+",
+    "description": "Jeu de Cartes. Thèmes : Maritime. Mécanismes : Chance & Hasard, Collection, Combinaison, Pioche, Prise de risque."
+  },
+  {
+    "titre": "Sea Salt & Paper - Extra salt",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "30 — 45 min",
+    "age": "8+",
+    "description": "Jeu de Cartes. Thèmes : Crustacés, Maritime. Mécanismes : Chance & Hasard, Collection, Combinaison, Pioche, Prise de risque."
+  },
+  {
+    "titre": "Seasons",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "60 min",
+    "age": "14+",
+    "description": "Jeu de Cartes, Jeu de plateau. Thèmes : Fantastique, Magie & Sorcellerie, Saisons. Mécanismes : Chance & Hasard, Combinaison, Draft, Gestion de main, Gestion de ressources."
+  },
+  {
+    "titre": "Service Compris!",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 6,
+    "duree": "45 min",
+    "age": "10+",
+    "description": "Jeu de Cartes. Thèmes : Alimentation, Fées & lutins, Humour, Monstres & Créatures, Survie. Mécanismes : Chance & Hasard, Élimination, Placement De Cartes."
+  },
+  {
+    "titre": "Shadow Hunters",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 4,
+    "joueursMax": 8,
+    "duree": "60 min",
+    "age": "8+",
+    "description": "Jeu de Cartes, Jeu de plateau. Thèmes : Chasse, Fantastique, Guerre, Magie & Sorcellerie, Monstres & Créatures, Mythologie. Mécanismes : Chance & Hasard, Déduction, Élimination, Rôle secret."
+  },
+  {
+    "titre": "Skyjo Action",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 8,
+    "duree": "30 min",
+    "age": "8+",
+    "description": "Jeu de Cartes. Thèmes : Abstrait. Mécanismes : Collection."
+  },
+  {
+    "titre": "Small World",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 5,
+    "duree": "75 min",
+    "age": "8+",
+    "description": "Jeu de plateau. Thèmes : Colonisation, Exploration, Fantastique, Médiéval, Médiéval Fantastique, Monstres & Créatures, Mythologie. Mécanismes : Conquête, Contrôle de zone, Déplacement, Négociation."
+  },
+  {
+    "titre": "Solenia",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 1,
+    "joueursMax": 4,
+    "duree": "30 — 45 min",
+    "age": "10+",
+    "description": "Jeu de plateau, Jeu en solo. Thèmes : Science-fiction, Transport & voyage. Mécanismes : Collecte & Transport, Déplacement, Gestion de ressources, Placement d'Ouvriers."
+  },
+  {
+    "titre": "Syllabus",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "15 min",
+    "age": "4+",
+    "description": "Jeu D'Éveil. Thèmes : Onirique. Mécanismes : Vocabulaire & Langage."
+  },
+  {
+    "titre": "T.I.M.E Stories",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "90+ min",
+    "age": "12+",
+    "description": "Jeu de plateau. Thèmes : Aventure, Enquêtes & Mystères, Folie, Science-fiction, Voyage temporel. Mécanismes : Chance & Hasard, Coopération, Déplacement, Énigme, Exploration, Roleplay."
+  },
+  {
+    "titre": "T.I.M.E Stories - La Prophétie des Dragons",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "90+ min",
+    "age": "12+",
+    "description": "Jeu de plateau. Thèmes : Fantastique, Médiéval, Science-fiction. Mécanismes : Chance & Hasard, Coopération, Déplacement, Énigme, Exploration, Roleplay."
+  },
+  {
+    "titre": "T.I.M.E Stories - Sous le masque",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 4,
+    "duree": "90+ min",
+    "age": "12+",
+    "description": "Jeu de plateau. Thèmes : Antiquité, Egypte, Science-fiction. Mécanismes : Chance & Hasard, Coopération, Déplacement, Énigme, Exploration, Roleplay."
+  },
+  {
+    "titre": "Talisman - Revised 4th Edition",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 6,
+    "duree": "60 — 120 min",
+    "age": "14+",
+    "description": "Jeu de plateau. Thèmes : Aventure, Médiéval Fantastique. Mécanismes : Affrontement Direct, Chance & Hasard, Jet De Dés, Parcours, Pioche, Roleplay."
+  },
+  {
+    "titre": "Talisman - Le cataclysme",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 6,
+    "duree": "60 — 120 min",
+    "age": "14+",
+    "description": "Jeu de plateau. Thèmes : Aventure, Médiéval Fantastique. Mécanismes : Affrontement Direct, Chance & Hasard, Jet De Dés, Parcours, Pioche, Roleplay."
+  },
+  {
+    "titre": "Time's Up ! Best Of",
+    "categorie": "ambiance",
+    "categorieLabel": "Ambiance",
+    "joueursMin": 4,
+    "joueursMax": 12,
+    "duree": "45 min",
+    "age": "12+",
+    "description": "Jeu d'Ambiance, Jeu de Cartes. Thèmes : Culture générale. Mécanismes : Mémorisation."
+  },
+  {
+    "titre": "Unlock! - Heroic Adventures",
+    "categorie": "enquete",
+    "categorieLabel": "Enquête / Escape",
+    "joueursMin": 1,
+    "joueursMax": 6,
+    "duree": "60 min",
+    "age": "10+",
+    "description": "Escape Game, Jeu de Cartes, Jeu en solo. Thèmes : Enquêtes & Mystères. Mécanismes : Combinaison, Coopération, Déduction, Énigme, Exploration, Logique, Observation."
+  },
+  {
+    "titre": "Uno",
+    "categorie": "famille",
+    "categorieLabel": "Famille",
+    "joueursMin": 2,
+    "joueursMax": 10,
+    "duree": "30 min",
+    "age": "7+",
+    "description": "Jeu de Cartes. Thèmes : Abstrait, Chiffres, Couleurs. Mécanismes : Défausse, Rapidité, Simultanéité."
+  },
+  {
+    "titre": "Villainous",
+    "categorie": "strategie",
+    "categorieLabel": "Stratégie",
+    "joueursMin": 2,
+    "joueursMax": 6,
+    "duree": "40 — 120 min",
+    "age": "10+",
+    "description": "Jeu de Cartes. Thèmes : Contes, Dessin animé, Fantastique, Médiéval. Mécanismes : Asymétrie, Combinaison, Gestion de main, Points d'action."
+  },
+  {
+    "titre": "Wa Chat Bi",
+    "categorie": "ambiance",
+    "categorieLabel": "Ambiance",
+    "joueursMin": 3,
+    "joueursMax": 7,
+    "duree": "20 min",
+    "age": "8+",
+    "description": "Jeu de Cartes. Thèmes : Alimentation, Animaux, Asie, Chats, Japon. Mécanismes : Bluff, Prise de risque, Stop ou encore."
+  },
+  {
     "titre": "Carcassonne - BigBox",
     "categorie": "strategie",
     "categorieLabel": "Stratégie",
