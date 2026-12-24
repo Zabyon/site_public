@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réponse à l'Alerte - Saint-Vallier-de-Thiey</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Tangerine:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../escape.css"/>
+    <style>
+        .response-frame {
+            max-width: 650px;
+            margin: 30px auto;
+            padding: 25px;
+            background: #e8d8b7;
+            background-image: radial-gradient(ellipse at center, #f4e8c1 0%, #d8be91 100%);
+            border: 2px solid #5c4428;
+            border-radius: 4px;
+            box-shadow: 0 0 0 1px #a88956, 0 8px 15px rgba(0,0,0,0.3), inset 0 0 15px rgba(139, 90, 43, 0.3);
+        }
+
+        .response-frame label {
+            display: block;
+            font-family: 'Cinzel', serif;
+            font-weight: 700;
+            font-size: 1rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--imperial-red);
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .response-input {
+            width: 100%;
+            min-height: 150px;
+            padding: 15px;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: var(--text-color);
+            background: #f2ebd9;
+            border: 2px solid #3a2e2b;
+            border-radius: 4px;
+            resize: vertical;
+            box-shadow: inset 0 2px 6px rgba(0,0,0,0.2);
+        }
+
+        .response-input:focus {
+            outline: none;
+            border-color: var(--gold-dark);
+            box-shadow: inset 0 2px 6px rgba(0,0,0,0.2), 0 0 0 2px var(--gold);
+        }
+
+        .response-input::placeholder {
+            color: #6b5b4f;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="document-wrapper">
+        <div class="corner-decoration top-left"></div>
+        <div class="corner-decoration top-right"></div>
+        <div class="corner-decoration bottom-left"></div>
+        <div class="corner-decoration bottom-right"></div>
+
+        <header>
+            <div class="imperial-header">Grande Armée — État-Major Général</div>
+            <h1>Réponse à l'Alerte</h1>
+            <div class="subtitle">Rapport au Dépôt Général de la Guerre</div>
+        </header>
+
+        <main>
+            <div class="intro-text">
+                <p>
+                    L'alerte a été transmise. À toi maintenant de rédiger ta réponse
+                    à l'État-Major Impérial.
+                </p>
+                <p>
+                    Rédige ton rapport ci-dessous, puis valide-le pour transmettre
+                    ta réponse au village.
+                </p>
+            </div>
+
+            <div class="response-frame">
+                <label for="response-input">Ta réponse</label>
+                <textarea
+                    id="response-input"
+                    class="response-input"
+                    placeholder="Écris ta réponse ici..."
+                ></textarea>
+            </div>
+
+            <div class="action-container">
+                <button class="parchment-btn" id="validateBtn" type="button">
+                    Valider la réponse
+                </button>
+            </div>
+        </main>
+
+        <footer>
+            Service Cartographique Impérial — Répertoire Tactique
+        </footer>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const btn = document.getElementById('validateBtn');
+            const input = document.getElementById('response-input');
+
+            btn.addEventListener('click', () => {
+                // TODO: ajouter la logique de validation de la réponse (JS à venir)
+                btn.style.opacity = '0.8';
+                btn.textContent = 'Validation...';
+            });
+        });
+    </script>
+</body>
+</html>
