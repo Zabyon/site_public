@@ -509,6 +509,13 @@
             min-height: 25px;
         }
 
+        #errorMessage:not(:empty) {
+            background: rgba(107, 20, 20, 0.12);
+            border: 1px solid var(--imperial-red);
+            padding: 10px 15px;
+            border-radius: 4px;
+        }
+
         /* ================================
            FOOTER
            ================================ */
@@ -882,18 +889,24 @@ document.addEventListener(
 
             try {
 
-                cameraStream =
-                    await navigator.mediaDevices.getUserMedia({
-
-                        video: {
-                            facingMode: {
-                                ideal: "environment"
-                            }
-                        },
-
-                        audio: false
-
-                    });
+                try {
+                    cameraStream =
+                        await navigator.mediaDevices.getUserMedia({
+                            video: {
+                                width: { ideal: 1280 },
+                                height: { ideal: 720 },
+                                facingMode: { ideal: "environment" }
+                            },
+                            audio: false
+                        });
+                } catch (e1) {
+                    // Fallback for Firefox desktop or strict environments where facingMode fails
+                    cameraStream =
+                        await navigator.mediaDevices.getUserMedia({
+                            video: true,
+                            audio: false
+                        });
+                }
 
 
                 video.srcObject =
