@@ -870,76 +870,89 @@ document.addEventListener(
            ===================================== */
 
         async function startCamera() {
+    errorMessage.textContent = "";
 
-            errorMessage.textContent = "";
+    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+        errorMessage.textContent =
+            "L'appareil photo n'est pas accessible avec ce navigateur.";
+        return;
+    }
 
+    stopCamera();
 
-            if (
-                !navigator.mediaDevices ||
-                !navigator.mediaDevices.getUserMedia
-            ) {
-
-                errorMessage.textContent =
-                    "L'appareil photo n'est pas accessible avec ce navigateur.";
-
-                return;
-
-            }
-
-
-            try {
-
-                try {
-                    cameraStream =
-                        await navigator.mediaDevices.getUserMedia({
-                            video: {
-                                width: { ideal: 1280 },
-                                height: { ideal: 720 },
-                                facingMode: { ideal: "environment" }
-                            },
-                            audio: false
-                        });
-                } catch (e1) {
-                    // Fallback for Firefox desktop or strict environments where facingMode fails
-                    cameraStream =
-                        await navigator.mediaDevices.getUserMedia({
-                            video: true,
-                            audio: false
-                        });
-                }
-
-
-                video.srcObject =
-                    cameraStream;
-
-
-                // Fix Firefox: ensure metadata is loaded before playing and enabling buttons
-                video.onloadedmetadata = async () => {
-                    try {
-                        await video.play();
-                        takePhotoBtn.disabled = false;
-                        startCameraBtn.style.display = "none";
-                    } catch (e) {
-                        console.error(e);
-                        errorMessage.textContent = "Erreur lors du lancement de la vidéo.";
-                    }
-                };
-
-            }
-            catch (error) {
-
-                console.error(error);
-
-
-                errorMessage.textContent =
-                    "Impossible d'accéder à l'appareil photo. Vérifiez l'autorisation de la caméra et que la page est ouverte en HTTPS.";
-
-            }
-
+    const constraintsList = [
+        {
+            video: {
+                width: { ideal: 1280 },
+                height: { ideal: 720 },
+                facingMode: { ideal: "environment" }
+            },
+            audio: false
+        },
+        {
+            video: { facingMode: "environment" },
+            audio: false
+        },
+        {
+            video: true,
+            audio: false
         }
+    ];
 
+    let lastError = null;
 
-        /* =====================================
+    for (const constraints of constraintsList) {
+        try {
+            cameraStream = await navigator.mediaDevices.getUserMedia(constraints);
+            break;
+        } catch (err) {
+            lastError = err;
+            cameraStream = null;
+        }
+    }
+
+    if (!cameraStream) {
+        console.error("getUserMedia error:", lastError);
+        const name = lastError?.name || "Erreur";
+        if (name === "NotAllowedError" || name === "PermissionDeniedError") {
+            errorMessage.textContent =
+                "Accès refusé dans Firefox. Clique sur l'icône caméra dans la barre d'adresse pour autoriser l'accès.";
+        } else if (name === "NotFoundError" || name === "DevicesNotFoundError") {
+            errorMessage.textContent =
+                "Aucune caméra détectée par Firefox.";
+        } else if (name === "NotReadableError" || name === "TrackStartError") {
+            errorMessage.textContent =
+                "La caméra est déjà utilisée par une autre application ou un autre onglet.";
+        } else {
+            errorMessage.textContent =
+                `Impossible d'accéder à la caméra (${name}). Vérifie les permissions Firefox.`;
+        }
+        return;
+    }
+
+    video.srcObject = cameraStream;
+
+    try {
+        await new Promise((resolve) => {
+            if (video.readyState >= 1) {
+                resolve();
+            } else {
+                video.addEventListener("loadedmetadata", resolve, { once: true });
+            }
+        });
+        await video.play();
+        takePhotoBtn.disabled = false;
+        startCameraBtn.style.display = "none";
+    } catch (e) {
+        console.error("video.play error:", e);
+        errorMessage.textContent = "Erreur lors du lancement du flux vidéo dans Firefox.";
+    }
+}
+
+        
+            
+         
+                /*================================
            PRISE DE PHOTO
            ===================================== */
 
