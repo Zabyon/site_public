@@ -263,6 +263,7 @@
             display: block;
 
             width: 100%;
+            height: auto;
             max-height: 70vh;
 
             object-fit: contain;
@@ -635,11 +636,13 @@
                     autoplay
                     playsinline
                     muted
+                    style="width: 100%; height: auto;"
                 ></video>
 
 
                 <canvas
                     id="photoCanvas"
+                    style="width: 100%; height: auto;"
                 ></canvas>
 
             </div>
@@ -897,15 +900,17 @@ document.addEventListener(
                     cameraStream;
 
 
-                await video.play();
-
-
-                takePhotoBtn.disabled =
-                    false;
-
-
-                startCameraBtn.style.display =
-                    "none";
+                // Fix Firefox: ensure metadata is loaded before playing and enabling buttons
+                video.onloadedmetadata = async () => {
+                    try {
+                        await video.play();
+                        takePhotoBtn.disabled = false;
+                        startCameraBtn.style.display = "none";
+                    } catch (e) {
+                        console.error(e);
+                        errorMessage.textContent = "Erreur lors du lancement de la vidéo.";
+                    }
+                };
 
             }
             catch (error) {
@@ -927,17 +932,12 @@ document.addEventListener(
 
         function takePhoto() {
 
-            if (!video.videoWidth) {
-                return;
-            }
+            // Fallback dimensions for Firefox if videoWidth/videoHeight aren't immediately populated
+            const width = video.videoWidth || video.clientWidth || 640;
+            const height = video.videoHeight || video.clientHeight || 480;
 
-
-            canvas.width =
-                video.videoWidth;
-
-
-            canvas.height =
-                video.videoHeight;
+            canvas.width = width;
+            canvas.height = height;
 
 
             context.drawImage(
